@@ -1,19 +1,8 @@
-#!/usr/bin/env python3
+from modules.config_manager import ConfigManager
 
-"""
-BioOmicsToolkit
-Version : 0.1.0
-Author  : Satya Vivek
-"""
+config = ConfigManager()
+setting  = config.load()
 
-def main():
-    print("=" * 60)
-    print("🧬 BioOmicsToolkit v0.1.0")
-    print("Automated Functional Analysis Toolkit")
-    print("=" * 60)
-    print("Status : Toolkit Started Successfully")
-    print()
-
-
-if __name__ == "__main__":
-    main()
+print("Project: ", setting["project"]["name"])
+print("Version: ", setting["project"]["version"])
+print("Organism: ", setting["organism"]["species"])

@@ -1,0 +1,23 @@
+project:
+  name: BioOmicsToolkit
+  version: "0.1.0"
+
+author:
+  name: "Satya Vivek"
+
+organism:
+  species: human
+
+deg:
+  padj: 0.05
+  log2fc: 1.0
+
+analysis:
+  go_bp: true
+  go_mf: true
+  go_cc: true
+  kegg: true
+  reactome: true
+
+output:
+  directory: results/
